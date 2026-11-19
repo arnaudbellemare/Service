@@ -1,0 +1,22 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="vg" x1="100" y1="50" x2="400" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e4e4e7"/>
+      <stop offset="40%" stop-color="#c0c0c6"/>
+      <stop offset="100%" stop-color="#8a8a92"/>
+    </linearGradient>
+    <linearGradient id="sg" x1="350" y1="50" x2="430" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f0f0f2"/>
+      <stop offset="100%" stop-color="#b0b0b8"/>
+    </linearGradient>
+  </defs>
+  <!-- Left arm of V - sweeping curve -->
+  <path d="M88 72 C60 72 56 108 76 148 L224 436 C234 456 250 460 258 440 L262 430" fill="url(#vg)"/>
+  <path d="M128 72 C118 72 110 92 118 118 L252 430" fill="url(#vg)" opacity="0.5"/>
+  <!-- Right arm of V -->
+  <path d="M258 440 C266 460 282 456 290 436 L408 180 C418 156 410 140 396 140 L388 142" fill="url(#vg)"/>
+  <!-- Combined V solid fill -->
+  <path d="M80 80 C56 68 48 100 72 150 L238 446 C248 468 268 468 278 446 L416 178 C432 140 412 124 392 138 L278 420 C268 440 248 440 238 420 L96 120 C86 96 92 82 80 80Z" fill="url(#vg)"/>
+  <!-- 4-pointed star -->
+  <path d="M396 56 L406 114 L456 124 L406 134 L396 192 L386 134 L336 124 L386 114 Z" fill="url(#sg)"/>
+</svg>
